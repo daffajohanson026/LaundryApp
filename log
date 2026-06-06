@@ -1,0 +1,17 @@
+[33mcommit 2878f0ac56f8d38b3a06070f7486e81a9235d0e0[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mreplace-bootstrap-with-minimal[m[33m)[m
+Author: daffajohanson026 <daffajohanson026@student.unsrat.ac.id>
+Date:   Sun Jun 7 05:02:27 2026 +0800
+
+    chore: remove vendor plugin folders
+
+[33mcommit 2328c67cc1d10a002002d3e93abeb1e160cd88cc[m
+Author: daffajohanson026 <daffajohanson026@student.unsrat.ac.id>
+Date:   Sun Jun 7 05:01:47 2026 +0800
+
+    chore: remove unneeded vendor JS and bootstrap plugins
+
+[33mcommit 4b793719d350202714c02adb63d7457469093421[m[33m ([m[1;33mtag: [m[1;33mbackup-4b79371[m[33m)[m
+Author: daffajohanson026 <daffajohanson026@student.unsrat.ac.id>
+Date:   Sun Jun 7 04:50:36 2026 +0800
+
+    Replace Bootstrap/AdminLTE includes with minimal CSS/JS (minimal replacement)
