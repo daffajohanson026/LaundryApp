@@ -1,0 +1,61 @@
+/* Minimal replacement for Bootstrap/AdminLTE styles used by the app */
+:root{--primary:#007bff;--warning:#ffc107;--danger:#dc3545;--success:#28a745;--muted:#6c757d}
+*{box-sizing:border-box}
+body{font-family:Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;margin:0;color:#212529;background:#f4f6f9}
+.container-fluid{width:100%;padding:0 15px;margin-right:auto;margin-left:auto}
+.row{display:flex;flex-wrap:wrap;margin:0 -15px}
+[class*="col-"]{padding:0 15px;flex:1 0 0%}
+.col-13{flex:0 0 100%;max-width:100%}
+.text-center{text-align:center}
+
+.navbar{display:flex;align-items:center;justify-content:space-between;padding:.5rem 1rem;background:#fff;border-bottom:1px solid #dee2e6}
+.navbar-brand{font-weight:700}
+.navbar-toggler{background:transparent;border:0;padding:.25rem .75rem;cursor:pointer}
+.navbar-toggler-icon{display:inline-block;width:1.5em;height:1.5em;background:#ccc}
+.collapse{display:none}
+.collapse.show{display:block}
+
+.card{background:#fff;border:1px solid #dee2e6;border-radius:.25rem;margin-bottom:1rem}
+.card-header{padding:.75rem 1.25rem;border-bottom:1px solid #dee2e6;background:transparent}
+.card-body{padding:1.25rem}
+
+.login-box{max-width:420px;margin:6rem auto}
+.login-page .card-outline.card-primary{border-top:3px solid var(--primary)}
+
+.btn{display:inline-block;font-weight:400;color:#212529;text-align:center;vertical-align:middle;user-select:none;background-color:transparent;border:1px solid transparent;padding:.375rem .75rem;border-radius:.25rem;cursor:pointer}
+.btn:disabled{opacity:.65;cursor:not-allowed}
+.btn-primary{color:#fff;background-color:var(--primary);border-color:var(--primary)}
+.btn-warning{color:#212529;background-color:var(--warning);border-color:var(--warning)}
+.btn-danger{color:#fff;background-color:var(--danger);border-color:var(--danger)}
+.btn-default{color:#212529;background-color:#e9ecef;border-color:#e9ecef}
+.btn-sm{padding:.25rem .5rem;font-size:.875rem;border-radius:.2rem}
+.btn-block{display:block;width:100%}
+
+.input-group{display:flex;align-items:center;margin-bottom:1rem}
+.input-group .form-control{flex:1;border:1px solid #ced4da;padding:.5rem .75rem;border-radius:.25rem}
+.input-group-append{margin-left:.5rem}
+.input-group-text{display:flex;align-items:center;padding:.375rem .75rem;border:1px solid #ced4da;background:#e9ecef;border-radius:.25rem}
+
+.alert{position:relative;padding:.75rem 1.25rem;margin-bottom:1rem;border:1px solid transparent;border-radius:.25rem}
+.alert-dismissible .close{position:absolute;top:.25rem;right:.5rem;background:transparent;border:0;font-size:1.2rem}
+.alert-warning{background:#fff3cd;border-color:#ffeeba;color:#856404}
+.alert-success{background:#d4edda;border-color:#c3e6cb;color:#155724}
+.alert-info{background:#d1ecf1;border-color:#bee5eb;color:#0c5460}
+
+.modal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;align-items:center;justify-content:center;z-index:1050}
+.modal.show{display:flex}
+.modal-backdrop{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.5);z-index:1040}
+.modal-dialog{max-width:600px;width:100%;margin:1.75rem auto}
+.modal-content{background:#fff;border:1px solid #999;border-radius:.3rem;overflow:hidden}
+.modal-header,.modal-body,.modal-footer{padding:1rem}
+.modal-header{border-bottom:1px solid #e9ecef}
+.modal-footer{border-top:1px solid #e9ecef;text-align:right}
+
+/* simple utilities */
+.float-right{float:right}
+.d-none{display:none}
+.d-sm-inline{display:inline}
+
+/* basic table */
+table{width:100%;border-collapse:collapse}
+td,th{padding:.5rem;border:1px solid #dee2e6}
